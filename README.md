@@ -21,10 +21,8 @@
 ## GitHub Stats
 
 <p align="center">
-  <a href="https://github.com/ChanvhsDev">
-    <img height="170" src="https://github-readme-stats.vercel.app/api?username=ChanvhsDev&show_icons=true&theme=transparent&hide_border=true&include_all_commits=true&custom_title=Chan%27s%20GitHub%20Stats&v=2" alt="GitHub stats" />
-    <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ChanvhsDev&layout=compact&theme=transparent&hide_border=true&langs_count=8&v=2" alt="Top languages" />
-  </a>
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=ChanvhsDev&show_icons=true&theme=dark&include_all_commits=true&custom_title=Chan%27s%20GitHub%20Stats&v=1" alt="GitHub stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ChanvhsDev&layout=compact&theme=dark&langs_count=8&v=1" alt="Top languages" />
 </p>
 
 ### Let's connect!

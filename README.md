@@ -22,7 +22,7 @@
 
 <p align="center">
   <img height="170" src="https://github-readme-stats.vercel.app/api?username=ChanvhsDev&show_icons=true&theme=dark&include_all_commits=true&custom_title=Chan%27s%20GitHub%20Stats&v=1" alt="GitHub stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ChanvhsDev&layout=compact&theme=dark&langs_count=8&v=1" alt="Top languages" />
+  <img height="170" src="https://[your-project-name.vercel.app](https://marine-reviewer.vercel.app/)/api?username=ChanvhsDev&count_private=true&theme=dark" alt="GitHub stats" />
 </p>
 
 ### Let's connect!

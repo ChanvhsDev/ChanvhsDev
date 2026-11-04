@@ -22,7 +22,7 @@
 
 <p align="center">
   <img height="170" src="https://github-readme-stats.vercel.app/api?username=ChanvhsDev&show_icons=true&theme=dark&include_all_commits=true&custom_title=Chan%27s%20GitHub%20Stats&v=1" alt="GitHub stats" />
-<img height="170" src="[Semi final 4 ♡/](https://marine-reviewer.vercel.app/)api?username=ChanvhsDev&count_private=true&theme=dark" alt="GitHub stats" 
+<img height="170" src="https://marine-reviewer.vercel.app/api?username=ChanvhsDev&count_private=true&theme=dark" alt="GitHub stats" />
 
  
 ### Let's connect!

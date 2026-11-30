@@ -19,9 +19,9 @@
 </div>
 
 ![GitHub Stats](https://ghstats.dev/api/card?username=ChanvhsDev)
-https://ghstats.dev/api/card?username=octocat
-![GitHub Stats Card](https://ghstats.dev/api/card?username=octocat)
-<img src="https://ghstats.dev/api/card?username=octocat" alt="GitHub Stats Card" />
+https://ghstats.dev/api/card?username=ChanvhsDev&border_radius=15.5&custom_title=MY+STAT
+![GitHub Stats Card](https://ghstats.dev/api/card?username=ChanvhsDev&border_radius=15.5&custom_title=MY+STAT)
+<img src="https://ghstats.dev/api/card?username=ChanvhsDev&border_radius=15.5&custom_title=MY+STAT" alt="GitHub Stats Card" />
  
 ### Let's connect!
 

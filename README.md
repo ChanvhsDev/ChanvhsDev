@@ -17,6 +17,11 @@
 <div align="center">
 <img src="https://skillicons.dev/icons?i=figma,ai,ps,pr,ae" />
 </div>
+
+![GitHub Stats](https://ghstats.dev/api/card?username=ChanvhsDev)
+https://ghstats.dev/api/card?username=octocat
+![GitHub Stats Card](https://ghstats.dev/api/card?username=octocat)
+<img src="https://ghstats.dev/api/card?username=octocat" alt="GitHub Stats Card" />
  
 ### Let's connect!
 

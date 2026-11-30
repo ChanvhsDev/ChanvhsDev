@@ -18,7 +18,11 @@
 <img src="https://skillicons.dev/icons?i=figma,ai,ps,pr,ae" />
 </div>
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=ChanvhsDev&theme=default&show_icons=true&hide_border=true&count_private=true)
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=ChanvhsDev&theme=github_dark&show_icons=true&hide_border=true&count_private=true" alt="GitHub Stats" />
+  <br />
+  <img src="https://streak-stats.demolab.com?user=ChanvhsDev&theme=github-dark&hide_border=true" alt="ChanvhsDev's GitHub Stats" />
+</p>
  
 ### Let's connect!
 

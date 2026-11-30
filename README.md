@@ -18,10 +18,7 @@
 <img src="https://skillicons.dev/icons?i=figma,ai,ps,pr,ae" />
 </div>
 
-![GitHub Stats](https://ghstats.dev/api/card?username=ChanvhsDev)
-https://ghstats.dev/api/card?username=ChanvhsDev&border_radius=15.5&custom_title=MY+STAT
-![GitHub Stats Card](https://ghstats.dev/api/card?username=ChanvhsDev&border_radius=15.5&custom_title=MY+STAT)
-<img src="https://ghstats.dev/api/card?username=ChanvhsDev&border_radius=15.5&custom_title=MY+STAT" alt="GitHub Stats Card" />
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=ChanvhsDev&theme=default&show_icons=true&hide_border=true&count_private=true)
  
 ### Let's connect!
 

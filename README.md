@@ -19,8 +19,12 @@
 </div>
 
 
- <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ChanvhsDev&theme=github_dark&show_icons=true&hide_border=true&count_private=true" alt="GitHub Stats" />
+<p align="center">
+  <a href="https://github-stats-extended-w72p.vercel.app/">
+    <img src="https://github-stats-extended-w72p.vercel.app/api?username=ChanvhsDev&show_icons=true&theme=github_dark&hide_border=true&count_private=true" alt="ChanvhsDev GitHub Stats" />
+  </a>
+</p>
+
   
   <div align="center">
   <img src="https://streak-stats.demolab.com?user=ChanvhsDev&theme=github-dark&hide_border=true" alt="ChanvhsDev's GitHub Stats" />

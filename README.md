@@ -21,13 +21,13 @@
 
 <p align="center">
   <a href="https://github-stats-extended-w72p.vercel.app/">
-    <img src="https://github-stats-extended-w72p.vercel.app/api?username=ChanvhsDev&show_icons=true&theme=github_dark&hide_border=true&count_private=true" alt="ChanvhsDev GitHub Stats" />
+    <img src="https://github-stats-extended-w72p.vercel.app/api?username=ChanvhsDev&include_all_commits=true&count_private=true&show_icons=true&hide_border=true&theme=blue_navy" />
   </a>
 </p>
 
   
   <div align="center">
-  <img src="https://streak-stats.demolab.com?user=ChanvhsDev&theme=github-dark&hide_border=true" alt="ChanvhsDev's GitHub Stats" />
+  <img src="https://github-stats-extended-w72p.vercel.app/api/top-langs?username=ChanvhsDev&langs_count=4&theme=tokyonight" />
 </div>
  
 ### Let's connect!
